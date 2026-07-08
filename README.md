@@ -1,0 +1,2 @@
+# Autoaim
+none
